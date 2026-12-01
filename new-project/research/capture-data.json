@@ -1,0 +1,1052 @@
+[
+  {
+    "slug": "qawolf",
+    "url": "https://www.qawolf.com",
+    "ok": true,
+    "title": "QA Wolf: AI Testing Platform for Fast, Fearless Releases",
+    "finalUrl": "https://www.qawolf.com/",
+    "styles": {
+      "h1": {
+        "font-family": "\"GT Flexa\", Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, sans-serif",
+        "font-size": "80px",
+        "font-weight": "500",
+        "line-height": "80px",
+        "letter-spacing": "-2.8px",
+        "color": "rgb(255, 255, 255)",
+        "max-width": "none",
+        "text-transform": "none"
+      },
+      "h1Text": "The AI Test Factory",
+      "body": {
+        "background-color": "rgb(59, 59, 239)",
+        "color": "rgb(255, 255, 255)",
+        "font-family": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "font-size": "14px"
+      },
+      "main": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "max-width": "1400px",
+        "padding-left": "48px",
+        "padding-right": "48px"
+      },
+      "nav": {
+        "height": "72px",
+        "background-color": "rgb(59, 59, 239)",
+        "position": "sticky"
+      },
+      "buttons": [
+        {
+          "text": "Start now",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(59, 59, 239)",
+          "border-radius": "8px",
+          "font-size": "13px",
+          "font-weight": "500",
+          "padding": "0px 16px",
+          "font-family": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "w": 93,
+          "h": 32
+        },
+        {
+          "text": "Start now",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(59, 59, 239)",
+          "border-radius": "8px",
+          "font-size": "16px",
+          "font-weight": "500",
+          "padding": "0px 24px",
+          "font-family": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+          "w": 121,
+          "h": 48
+        },
+        {
+          "text": "Accept",
+          "background-color": "rgb(59, 59, 239)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "8px",
+          "font-size": "13px",
+          "font-weight": "500",
+          "padding": "0px 16px",
+          "font-family": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, Inter, system-ui, sans-serif",
+          "w": 79,
+          "h": 32
+        },
+        {
+          "text": "Reject",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(21, 27, 38)",
+          "border-radius": "8px",
+          "font-size": "13px",
+          "font-weight": "500",
+          "padding": "0px 16px",
+          "font-family": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, Inter, system-ui, sans-serif",
+          "w": 73,
+          "h": 32
+        }
+      ],
+      "docHeight": 6893,
+      "h2": {
+        "font-family": "\"GT Flexa\", Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, sans-serif",
+        "font-size": "40px",
+        "font-weight": "500",
+        "line-height": "48px",
+        "letter-spacing": "-1.2px",
+        "color": "rgb(21, 27, 38)"
+      },
+      "p": {
+        "font-family": "Inter, system-ui, -apple-system, \"Segoe UI\", sans-serif, system-ui, -apple-system, \"Segoe UI\", sans-serif",
+        "font-size": "12px",
+        "line-height": "16px",
+        "color": "rgb(102, 112, 128)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "momentic",
+    "url": "https://momentic.ai",
+    "ok": true,
+    "title": "AI QA Engineer & AI Testing Platform | Momentic",
+    "finalUrl": "https://momentic.ai/",
+    "styles": {
+      "h1": {
+        "font-family": "\"BDO Grotesk\", \"BDO Grotesk Fallback\", sans-serif",
+        "font-size": "56px",
+        "font-weight": "500",
+        "line-height": "60.48px",
+        "letter-spacing": "-2.24px",
+        "color": "rgb(28, 28, 28)",
+        "max-width": "none",
+        "text-transform": "none"
+      },
+      "h1Text": "Catch bugs before they ship.",
+      "body": {
+        "background-color": "rgb(245, 243, 242)",
+        "color": "rgb(0, 0, 0)",
+        "font-family": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif",
+        "font-size": "16px"
+      },
+      "main": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "65px",
+        "background-color": "rgb(245, 243, 242)",
+        "position": "relative"
+      },
+      "buttons": [
+        {
+          "text": "Contact sales",
+          "background-color": "rgba(127, 128, 111, 0.06)",
+          "color": "rgb(28, 28, 28)",
+          "border-radius": "8px",
+          "font-size": "14px",
+          "font-weight": "500",
+          "padding": "8px 14px",
+          "font-family": "\"BDO Grotesk\", \"BDO Grotesk Fallback\", sans-serif",
+          "w": 126,
+          "h": 34
+        },
+        {
+          "text": "Try for free",
+          "background-color": "rgb(135, 247, 0)",
+          "color": "rgb(28, 28, 28)",
+          "border-radius": "8px",
+          "font-size": "14px",
+          "font-weight": "500",
+          "padding": "8px 14px",
+          "font-family": "\"BDO Grotesk\", \"BDO Grotesk Fallback\", sans-serif",
+          "w": 109,
+          "h": 34
+        },
+        {
+          "text": "ENGINEERING\nAI testing agents in pull-re",
+          "background-color": "rgba(127, 128, 111, 0.06)",
+          "color": "rgb(28, 28, 28)",
+          "border-radius": "4px",
+          "font-size": "16px",
+          "font-weight": "400",
+          "padding": "12px 16px",
+          "font-family": "\"BDO Grotesk\", \"BDO Grotesk Fallback\", sans-serif",
+          "w": 307,
+          "h": 372
+        },
+        {
+          "text": "",
+          "background-color": "rgb(251, 251, 251)",
+          "color": "rgb(127, 128, 111)",
+          "border-radius": "0px",
+          "font-size": "16px",
+          "font-weight": "400",
+          "padding": "0px",
+          "font-family": "\"BDO Grotesk\", \"BDO Grotesk Fallback\", sans-serif",
+          "w": 191,
+          "h": 605
+        }
+      ],
+      "docHeight": 10088,
+      "h2": {
+        "font-family": "\"BDO Grotesk\", \"BDO Grotesk Fallback\", sans-serif",
+        "font-size": "40px",
+        "font-weight": "500",
+        "line-height": "48px",
+        "letter-spacing": "-1.6px",
+        "color": "rgb(28, 28, 28)"
+      },
+      "p": {
+        "font-family": "\"BDO Grotesk\", \"BDO Grotesk Fallback\", sans-serif",
+        "font-size": "13px",
+        "line-height": "15.6px",
+        "color": "rgb(255, 255, 255)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "mabl",
+    "url": "https://www.mabl.com",
+    "ok": true,
+    "title": "Agentic Testing for the Next Generation of Software | mabl",
+    "finalUrl": "https://www.mabl.com/",
+    "styles": {
+      "h1": {
+        "font-family": "Panton, Quicksand, \"Helvetica Neue\", Arial, sans-serif",
+        "font-size": "64.6656px",
+        "font-weight": "400",
+        "line-height": "74.3654px",
+        "letter-spacing": "-1.29331px",
+        "color": "rgb(22, 22, 22)",
+        "max-width": "none",
+        "text-transform": "none"
+      },
+      "h1Text": "Don’t let code outrun confidence.",
+      "body": {
+        "background-color": "rgb(255, 255, 255)",
+        "color": "rgb(68, 78, 97)",
+        "font-family": "\"Open Sans\", sans-serif",
+        "font-size": "20px"
+      },
+      "main": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "68px",
+        "background-color": "rgb(255, 255, 255)",
+        "position": "sticky"
+      },
+      "buttons": [
+        {
+          "text": "FREE TRIAL",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(0, 0, 0)",
+          "border-radius": "8px",
+          "font-size": "12.8px",
+          "font-weight": "600",
+          "padding": "17px 20px",
+          "font-family": "\"Open Sans\", sans-serif",
+          "w": 125,
+          "h": 54
+        },
+        {
+          "text": "BOOK A DEMO",
+          "background-color": "rgb(24, 22, 22)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "8px",
+          "font-size": "12.8px",
+          "font-weight": "600",
+          "padding": "17px 20px",
+          "font-family": "\"Open Sans\", sans-serif",
+          "w": 153,
+          "h": 56
+        },
+        {
+          "text": "Book a Demo",
+          "background-color": "rgb(22, 22, 22)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "6px",
+          "font-size": "14px",
+          "font-weight": "600",
+          "padding": "0px 18px",
+          "font-family": "\"Open Sans\", system-ui, -apple-system, sans-serif",
+          "w": 127,
+          "h": 48
+        }
+      ],
+      "docHeight": 10930,
+      "h2": {
+        "font-family": "Panton, \"Trebuchet MS\", sans-serif",
+        "font-size": "40px",
+        "font-weight": "400",
+        "line-height": "48px",
+        "letter-spacing": "normal",
+        "color": "rgb(23, 23, 23)"
+      },
+      "p": {
+        "font-family": "\"Open Sans\", sans-serif",
+        "font-size": "18px",
+        "line-height": "24px",
+        "color": "rgb(33, 33, 33)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "octomind",
+    "url": "https://www.octomind.dev",
+    "ok": false,
+    "error": "Error: page.goto: net::ERR_NAME_NOT_RESOLVED at https://www.octomind.dev/\nCall log:\n\u001b[2m  - navigating to \"https://www.octomind.dev/\", waiting until \"domcontentloaded\"\u001b[22m\n"
+  },
+  {
+    "slug": "testsprite",
+    "url": "https://www.testsprite.com",
+    "ok": true,
+    "title": "AI Testing Agent & Automation Platform | TestSprite",
+    "finalUrl": "https://www.testsprite.com/",
+    "styles": {
+      "h1": {
+        "font-family": "Newsreader, \"Geist Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+        "font-size": "71.68px",
+        "font-weight": "400",
+        "line-height": "75.9808px",
+        "letter-spacing": "-1.0752px",
+        "color": "rgb(21, 25, 22)",
+        "max-width": "none",
+        "text-transform": "none"
+      },
+      "h1Text": "Every code change,\nverified end to end.",
+      "body": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "color": "rgb(0, 0, 0)",
+        "font-family": "\"Open Sauce Two\", sans-serif",
+        "font-size": "16px"
+      },
+      "main": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "73px",
+        "background-color": "oklab(0.987526 -0.0007011 0.00254703 / 0.8)",
+        "position": "static"
+      },
+      "buttons": [
+        {
+          "text": "Contact us",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(21, 25, 22)",
+          "border-radius": "4px",
+          "font-size": "14px",
+          "font-weight": "500",
+          "padding": "0px 14px",
+          "font-family": "\"Geist Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+          "w": 101,
+          "h": 36
+        },
+        {
+          "text": "Get started free",
+          "background-color": "rgb(23, 27, 24)",
+          "color": "rgb(251, 251, 249)",
+          "border-radius": "4px",
+          "font-size": "14px",
+          "font-weight": "500",
+          "padding": "0px 14px",
+          "font-family": "\"Geist Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+          "w": 136,
+          "h": 36
+        },
+        {
+          "text": "Get started free",
+          "background-color": "rgb(23, 27, 24)",
+          "color": "rgb(251, 251, 249)",
+          "border-radius": "4px",
+          "font-size": "16px",
+          "font-weight": "500",
+          "padding": "0px 22px",
+          "font-family": "\"Geist Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+          "w": 165,
+          "h": 48
+        },
+        {
+          "text": ">_\nWorking in a terminal?",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(21, 25, 22)",
+          "border-radius": "4px",
+          "font-size": "16px",
+          "font-weight": "500",
+          "padding": "0px 22px",
+          "font-family": "\"Geist Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+          "w": 238,
+          "h": 48
+        }
+      ],
+      "docHeight": 16563,
+      "h2": {
+        "font-family": "Newsreader, \"Geist Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+        "font-size": "56px",
+        "font-weight": "400",
+        "line-height": "58.24px",
+        "letter-spacing": "-0.84px",
+        "color": "rgb(245, 245, 244)"
+      },
+      "p": {
+        "font-family": "\"Geist Variable\", Inter, ui-sans-serif, system-ui, sans-serif",
+        "font-size": "20px",
+        "line-height": "27px",
+        "color": "rgb(21, 25, 22)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "checksum",
+    "url": "https://www.checksum.ai",
+    "ok": true,
+    "title": "Checksum: Ship faster without trading off quality",
+    "finalUrl": "https://checksum.ai/",
+    "styles": {
+      "h1": {
+        "font-family": "\"Google Sans\", sans-serif",
+        "font-size": "16px",
+        "font-weight": "700",
+        "line-height": "22.4px",
+        "letter-spacing": "normal",
+        "color": "rgb(0, 209, 255)",
+        "max-width": "none",
+        "text-transform": "uppercase"
+      },
+      "h1Text": "AI-GENERATED PLAYWRIGHT & API TESTS",
+      "body": {
+        "background-color": "rgb(11, 11, 38)",
+        "color": "rgba(255, 255, 255, 0.95)",
+        "font-family": "\"Google Sans\", sans-serif",
+        "font-size": "16px"
+      },
+      "main": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "45.5938px",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "position": "static"
+      },
+      "buttons": [
+        {
+          "text": "SKIP TO MAIN CONTENT",
+          "background-color": "rgb(209, 68, 36)",
+          "color": "rgba(255, 255, 255, 0.95)",
+          "border-radius": "8px",
+          "font-size": "12px",
+          "font-weight": "500",
+          "padding": "9.6px 18px",
+          "font-family": "\"Google Sans\", sans-serif",
+          "w": 186,
+          "h": 36
+        }
+      ],
+      "docHeight": 5697,
+      "h2": {
+        "font-family": "\"Google Sans\", sans-serif",
+        "font-size": "60px",
+        "font-weight": "500",
+        "line-height": "60px",
+        "letter-spacing": "-1.2px",
+        "color": "rgba(255, 255, 255, 0.95)"
+      },
+      "p": {
+        "font-family": "\"Google Sans\", sans-serif",
+        "font-size": "16px",
+        "line-height": "25.6px",
+        "color": "rgb(0, 209, 255)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "qa-tech",
+    "url": "https://qa.tech",
+    "ok": true,
+    "title": "AI QA for E2E and PR Testing on Web, Mobile & API",
+    "finalUrl": "https://qa.tech/",
+    "styles": {
+      "h1": {
+        "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+        "font-size": "52px",
+        "font-weight": "450",
+        "line-height": "54.6px",
+        "letter-spacing": "-1.82px",
+        "color": "rgb(20, 20, 20)",
+        "max-width": "1100px",
+        "text-transform": "none"
+      },
+      "h1Text": "The verification layer for QA declaring war on AI slop, devs building with AI, teams shipping fast, the autonomous softw",
+      "body": {
+        "background-color": "rgb(255, 255, 255)",
+        "color": "rgb(23, 23, 23)",
+        "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+        "font-size": "16px"
+      },
+      "main": {
+        "background-color": "rgb(255, 255, 255)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "65px",
+        "background-color": "rgba(250, 250, 250, 0.8)",
+        "position": "sticky"
+      },
+      "buttons": [
+        {
+          "text": "Get started for free",
+          "background-color": "rgb(23, 23, 23)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "9999px",
+          "font-size": "14px",
+          "font-weight": "500",
+          "padding": "6px 16px",
+          "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+          "w": 163,
+          "h": 34
+        },
+        {
+          "text": "Book a demo",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(23, 23, 23)",
+          "border-radius": "6px",
+          "font-size": "16px",
+          "font-weight": "600",
+          "padding": "12px 20px",
+          "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+          "w": 143,
+          "h": 50
+        },
+        {
+          "text": "Get started for free",
+          "background-color": "rgb(23, 23, 23)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "6px",
+          "font-size": "16px",
+          "font-weight": "600",
+          "padding": "12px 20px",
+          "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+          "w": 193,
+          "h": 50
+        },
+        {
+          "text": "Explore and improve test coverage",
+          "background-color": "rgb(234, 255, 129)",
+          "color": "rgb(23, 23, 23)",
+          "border-radius": "9999px",
+          "font-size": "14px",
+          "font-weight": "500",
+          "padding": "8px 20px",
+          "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+          "w": 274,
+          "h": 38
+        }
+      ],
+      "docHeight": 7312,
+      "h2": {
+        "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+        "font-size": "36px",
+        "font-weight": "600",
+        "line-height": "40px",
+        "letter-spacing": "normal",
+        "color": "rgb(64, 64, 64)"
+      },
+      "p": {
+        "font-family": "Geist, \"Geist Fallback\", ui-sans-serif, system-ui, sans-serif",
+        "font-size": "18px",
+        "line-height": "32px",
+        "color": "rgb(85, 85, 79)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "reflect",
+    "url": "https://reflect.run",
+    "ok": true,
+    "title": "AI-Powered UI Test Automation | Reflect by SmartBear",
+    "finalUrl": "https://smartbear.com/product/reflect/",
+    "styles": {
+      "h1": {
+        "font-family": "\"DM Sans\", sans-serif",
+        "font-size": "64px",
+        "font-weight": "700",
+        "line-height": "72px",
+        "letter-spacing": "normal",
+        "color": "rgb(255, 255, 255)",
+        "max-width": "none",
+        "text-transform": "none"
+      },
+      "h1Text": "AI Test Automation for Web and Mobile Apps",
+      "body": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "color": "rgb(33, 37, 41)",
+        "font-family": "\"DM Sans\", sans-serif",
+        "font-size": "16px"
+      },
+      "main": {
+        "background-color": "rgb(255, 255, 255)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "160px",
+        "background-color": "rgb(255, 255, 255)",
+        "position": "fixed"
+      },
+      "buttons": [
+        {
+          "text": "Cookie settings",
+          "background-color": "rgb(51, 51, 51)",
+          "color": "rgb(221, 221, 221)",
+          "border-radius": "4px",
+          "font-size": "13.5px",
+          "font-weight": "700",
+          "padding": "15px 20px",
+          "font-family": "sans-serif",
+          "w": 230,
+          "h": 43
+        },
+        {
+          "text": "ALLOW ALL COOKIES",
+          "background-color": "rgb(24, 116, 254)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "4px",
+          "font-size": "13.5px",
+          "font-weight": "700",
+          "padding": "15px 20px",
+          "font-family": "sans-serif",
+          "w": 230,
+          "h": 43
+        },
+        {
+          "text": "Try for free",
+          "background-color": "rgb(24, 116, 254)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "4px",
+          "font-size": "16px",
+          "font-weight": "600",
+          "padding": "12px 24px",
+          "font-family": "\"DM Sans\", sans-serif",
+          "w": 133,
+          "h": 50
+        },
+        {
+          "text": "Try Reflect for free",
+          "background-color": "rgb(24, 116, 254)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "4px",
+          "font-size": "16px",
+          "font-weight": "600",
+          "padding": "12px 24px",
+          "font-family": "\"DM Sans\", sans-serif",
+          "w": 192,
+          "h": 50
+        }
+      ],
+      "docHeight": 7077,
+      "h2": {
+        "font-family": "\"DM Sans\", sans-serif",
+        "font-size": "18px",
+        "font-weight": "600",
+        "line-height": "26.1px",
+        "letter-spacing": "0.9px",
+        "color": "rgb(178, 186, 207)"
+      },
+      "p": {
+        "font-family": "sans-serif",
+        "font-size": "20px",
+        "line-height": "20px",
+        "color": "rgb(221, 221, 221)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "functionize",
+    "url": "https://www.functionize.com",
+    "ok": true,
+    "title": "Agentic Code Validation for Every Release",
+    "finalUrl": "https://www.functionize.com/",
+    "styles": {
+      "h1": {
+        "font-family": "Rubik, Arial, sans-serif",
+        "font-size": "15px",
+        "font-weight": "400",
+        "line-height": "18px",
+        "letter-spacing": "0.75px",
+        "color": "rgb(240, 245, 243)",
+        "max-width": "none",
+        "text-transform": "uppercase"
+      },
+      "h1Text": "AGENTIC CODE VALIDATION",
+      "body": {
+        "background-color": "rgb(0, 0, 0)",
+        "color": "rgb(240, 245, 243)",
+        "font-family": "Rubik, Arial, sans-serif",
+        "font-size": "15px"
+      },
+      "main": {
+        "background-color": "rgb(0, 0, 0)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "48px",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "position": "static"
+      },
+      "buttons": [
+        {
+          "text": "SKIP TO MAIN CONTENT",
+          "background-color": "rgb(255, 51, 0)",
+          "color": "rgb(240, 245, 243)",
+          "border-radius": "7.5px",
+          "font-size": "11.25px",
+          "font-weight": "500",
+          "padding": "9px 16.875px",
+          "font-family": "Rubik, Arial, sans-serif",
+          "w": 167,
+          "h": 34
+        },
+        {
+          "text": "SKIP TO MAIN CONTENT",
+          "background-color": "rgb(255, 51, 0)",
+          "color": "rgb(240, 245, 243)",
+          "border-radius": "7.5px",
+          "font-size": "11.25px",
+          "font-weight": "500",
+          "padding": "9px 16.875px",
+          "font-family": "Rubik, Arial, sans-serif",
+          "w": 167,
+          "h": 34
+        }
+      ],
+      "docHeight": 5920,
+      "h2": {
+        "font-family": "\"Space Grotesk\", Arial, sans-serif",
+        "font-size": "67.5px",
+        "font-weight": "700",
+        "line-height": "67.5px",
+        "letter-spacing": "-2.025px",
+        "color": "rgb(240, 245, 243)"
+      },
+      "p": {
+        "font-family": "sans-serif",
+        "font-size": "15px",
+        "line-height": "24px",
+        "color": "rgb(242, 242, 242)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "applitools",
+    "url": "https://applitools.com",
+    "ok": true,
+    "title": "Applitools | AI-Augmented Testing",
+    "finalUrl": "https://applitools.com/",
+    "styles": {
+      "h1": {
+        "font-family": "\"Plus Jakarta Sans\", sans-serif",
+        "font-size": "62px",
+        "font-weight": "600",
+        "line-height": "74.4px",
+        "letter-spacing": "-1.86px",
+        "color": "rgb(39, 42, 43)",
+        "max-width": "100%",
+        "text-transform": "none"
+      },
+      "h1Text": "AI writes code fast.\nKnow it works and looks right.",
+      "body": {
+        "background-color": "rgb(255, 255, 255)",
+        "color": "rgb(0, 0, 0)",
+        "font-family": "\"Plus Jakarta Sans\", sans-serif",
+        "font-size": "18px"
+      },
+      "main": {
+        "background-color": "rgb(255, 255, 255)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "119px",
+        "background-color": "rgb(255, 255, 255)",
+        "position": "fixed"
+      },
+      "buttons": [
+        {
+          "text": "Start trial",
+          "background-color": "rgb(219, 0, 98)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "10px",
+          "font-size": "14px",
+          "font-weight": "700",
+          "padding": "10px 24px",
+          "font-family": "\"Plus Jakarta Sans\", sans-serif",
+          "w": 122,
+          "h": 36
+        },
+        {
+          "text": "Schedule a demo",
+          "background-color": "rgb(219, 0, 98)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "10px",
+          "font-size": "16px",
+          "font-weight": "700",
+          "padding": "8px 16px",
+          "font-family": "\"Plus Jakarta Sans\", sans-serif",
+          "w": 240,
+          "h": 46
+        },
+        {
+          "text": "Start your free trial",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(219, 0, 98)",
+          "border-radius": "10px",
+          "font-size": "16px",
+          "font-weight": "700",
+          "padding": "8px 16px",
+          "font-family": "\"Plus Jakarta Sans\", sans-serif",
+          "w": 240,
+          "h": 46
+        },
+        {
+          "text": "",
+          "background-color": "rgb(254, 254, 254)",
+          "color": "rgb(0, 0, 0)",
+          "border-radius": "0px",
+          "font-size": "18px",
+          "font-weight": "400",
+          "padding": "0px",
+          "font-family": "\"Plus Jakarta Sans\", sans-serif",
+          "w": 64,
+          "h": 64
+        }
+      ],
+      "docHeight": 6570,
+      "h2": {
+        "font-family": "\"Plus Jakarta Sans\", sans-serif",
+        "font-size": "20px",
+        "font-weight": "600",
+        "line-height": "28px",
+        "letter-spacing": "-0.2px",
+        "color": "rgb(255, 255, 255)"
+      },
+      "p": {
+        "font-family": "\"Plus Jakarta Sans\", sans-serif",
+        "font-size": "14px",
+        "line-height": "21px",
+        "color": "rgb(0, 0, 0)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "testim",
+    "url": "https://www.testim.io",
+    "ok": true,
+    "title": "Automated UI and Functional Testing - AI-Powered Stability - Testim.io",
+    "finalUrl": "https://www.testim.io/",
+    "styles": {
+      "h1": {
+        "font-family": "montbold",
+        "font-size": "50px",
+        "font-weight": "400",
+        "line-height": "55px",
+        "letter-spacing": "-0.1px",
+        "color": "rgb(27, 35, 49)",
+        "max-width": "480px",
+        "text-transform": "none"
+      },
+      "h1Text": "AI-driven testing for Salesforce, web, and mobile",
+      "body": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "color": "rgb(27, 35, 49)",
+        "font-family": "montsemibold, Arial, \"Helvetica Neue\", Helvetica, sans-serif",
+        "font-size": "16px"
+      },
+      "main": {
+        "background-color": "rgba(0, 0, 0, 0)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "84px",
+        "background-color": "rgb(255, 255, 255)",
+        "position": "fixed"
+      },
+      "buttons": [
+        {
+          "text": "TRY TESTIM FOR FREE",
+          "background-color": "rgb(61, 90, 254)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "3px",
+          "font-size": "14px",
+          "font-weight": "400",
+          "padding": "18px 17px 16px",
+          "font-family": "montbold",
+          "w": 209,
+          "h": 50
+        },
+        {
+          "text": "TRY TESTIM FOR FREE",
+          "background-color": "rgb(61, 90, 254)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "3px",
+          "font-size": "14px",
+          "font-weight": "400",
+          "padding": "20px 19px 18px",
+          "font-family": "montbold",
+          "w": 211,
+          "h": 54
+        }
+      ],
+      "docHeight": 7472,
+      "h2": {
+        "font-family": "montBold",
+        "font-size": "35px",
+        "font-weight": "700",
+        "line-height": "43.75px",
+        "letter-spacing": "normal",
+        "color": "rgb(27, 35, 49)"
+      },
+      "p": {
+        "font-family": "montsemibold",
+        "font-size": "20px",
+        "line-height": "33px",
+        "color": "rgb(27, 35, 49)"
+      }
+    },
+    "full": true
+  },
+  {
+    "slug": "autify",
+    "url": "https://autify.com",
+    "ok": false,
+    "title": "Autify｜AI Platform for Software Testing",
+    "finalUrl": "https://autify.com/",
+    "error": "TimeoutError: page.screenshot: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+  },
+  {
+    "slug": "rova",
+    "url": "https://www.rova.ai",
+    "ok": false,
+    "title": "rova.ai for sale | Spaceship.com",
+    "finalUrl": "https://www.rova.ai/",
+    "error": "Error: page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n\u001b[2m  - taking page screenshot\u001b[22m\n\u001b[2m  - waiting for fonts to load...\u001b[22m\n\u001b[2m  - fonts loaded\u001b[22m\n"
+  },
+  {
+    "slug": "scandium",
+    "url": "https://getscandium.com",
+    "ok": true,
+    "title": "Scandium: Your All-in-one AI-Powered Software QA Suite - Scandium",
+    "finalUrl": "https://getscandium.com/",
+    "styles": {
+      "h1": null,
+      "h1Text": null,
+      "body": {
+        "background-color": "rgb(255, 255, 255)",
+        "color": "rgb(141, 145, 150)",
+        "font-family": "Exo",
+        "font-size": "16px"
+      },
+      "main": {
+        "background-color": "rgb(255, 255, 255)",
+        "max-width": "none",
+        "padding-left": "0px",
+        "padding-right": "0px"
+      },
+      "nav": {
+        "height": "auto",
+        "background-color": "rgba(0, 0, 0, 0)",
+        "position": "relative"
+      },
+      "buttons": [
+        {
+          "text": "Request a Demo",
+          "background-color": "rgb(96, 165, 250)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "4px",
+          "font-size": "12px",
+          "font-weight": "600",
+          "padding": "12px 16px",
+          "font-family": "Exo",
+          "w": 129,
+          "h": 38
+        },
+        {
+          "text": "",
+          "background-color": "rgb(96, 165, 250)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "4px",
+          "font-size": "12px",
+          "font-weight": "600",
+          "padding": "12px 16px",
+          "font-family": "Exo",
+          "w": 103,
+          "h": 38
+        },
+        {
+          "text": "Explore",
+          "background-color": "rgb(25, 88, 184)",
+          "color": "rgb(255, 255, 255)",
+          "border-radius": "3px",
+          "font-size": "12px",
+          "font-weight": "600",
+          "padding": "15px 30px",
+          "font-family": "Exo, sans-serif",
+          "w": 105,
+          "h": 44
+        },
+        {
+          "text": "Request a demo",
+          "background-color": "rgb(255, 255, 255)",
+          "color": "rgb(25, 88, 184)",
+          "border-radius": "3px",
+          "font-size": "12px",
+          "font-weight": "600",
+          "padding": "15px 30px",
+          "font-family": "Exo, sans-serif",
+          "w": 156,
+          "h": 44
+        }
+      ],
+      "docHeight": 4563,
+      "h2": {
+        "font-family": "Exo, sans-serif",
+        "font-size": "48px",
+        "font-weight": "600",
+        "line-height": "52.8px",
+        "letter-spacing": "normal",
+        "color": "rgb(25, 88, 184)"
+      },
+      "p": {
+        "font-family": "Exo",
+        "font-size": "16px",
+        "line-height": "28px",
+        "color": "rgb(25, 88, 184)"
+      }
+    },
+    "full": true
+  }
+]

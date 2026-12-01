@@ -1,0 +1,999 @@
+[
+  {
+    "title": "QA Wolf: AI Testing Platform for Fast, Fearless Releases",
+    "h1": {
+      "text": "The AI Test Factory",
+      "font": "\"GT Flexa\"",
+      "size": 80,
+      "weight": "500",
+      "lh": 80,
+      "ls": "-2.8px",
+      "color": "rgb(255, 255, 255)",
+      "w": 684,
+      "h": 80,
+      "top": 260
+    },
+    "h2": {
+      "text": "Your agent builds the feature.\nQA Wolf builds the test suite.",
+      "font": "\"GT Flexa\"",
+      "size": 40,
+      "weight": "500",
+      "lh": 48,
+      "ls": "-1.2px",
+      "color": "rgb(21, 27, 38)",
+      "w": 760,
+      "h": 96,
+      "top": 1053
+    },
+    "heroP": {
+      "text": "The most advanced agents, infrastructure, and experts for creating, running, and maintaini",
+      "font": "Inter",
+      "size": 20,
+      "weight": "400",
+      "lh": 32,
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "w": 520,
+      "h": 96,
+      "top": 364
+    },
+    "ctas": [
+      {
+        "text": "Start now",
+        "font": "Inter",
+        "size": 16,
+        "weight": "500",
+        "lh": 0,
+        "ls": "normal",
+        "color": "rgb(59, 59, 239)",
+        "w": 121,
+        "h": 48,
+        "top": 492
+      }
+    ],
+    "headerH": 72,
+    "sections": [
+      {
+        "pt": 24,
+        "pb": 32,
+        "mt": 0,
+        "h": 181
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 743
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 394
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 667
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 370
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 440
+      }
+    ],
+    "docH": 6893,
+    "slug": "qawolf",
+    "url": "https://www.qawolf.com"
+  },
+  {
+    "title": "AI QA Engineer & AI Testing Platform | Momentic",
+    "h1": {
+      "text": "Try Mo on your app.",
+      "font": "\"BDO Grotesk\"",
+      "size": 96,
+      "weight": "500",
+      "lh": 104,
+      "ls": "-3.84px",
+      "color": "rgb(28, 28, 28)",
+      "w": 843,
+      "h": 104,
+      "top": 7157
+    },
+    "h2": {
+      "text": "Catch bugs before they ship.",
+      "font": "\"BDO Grotesk\"",
+      "size": 56,
+      "weight": "500",
+      "lh": 60,
+      "ls": "-2.24px",
+      "color": "rgb(28, 28, 28)",
+      "w": 703,
+      "h": 121,
+      "top": 220
+    },
+    "heroP": {
+      "text": "Momentic is an AI QA platform that explores your web, iOS and Android apps to find bugs, t",
+      "font": "\"BDO Grotesk\"",
+      "size": 20,
+      "weight": "400",
+      "lh": 24,
+      "ls": "-0.4px",
+      "color": "rgb(115, 115, 115)",
+      "w": 656,
+      "h": 72,
+      "top": 437
+    },
+    "ctas": [
+      {
+        "text": "TRY FOR FREE",
+        "font": "\"Basically A Mono\"",
+        "size": 16,
+        "weight": "500",
+        "lh": 18,
+        "ls": "-0.32px",
+        "color": "rgb(28, 28, 28)",
+        "w": 154,
+        "h": 42,
+        "top": 541
+      },
+      {
+        "text": "SETUP FOR AGENTS",
+        "font": "\"Basically A Mono\"",
+        "size": 16,
+        "weight": "500",
+        "lh": 18,
+        "ls": "-0.32px",
+        "color": "rgb(28, 28, 28)",
+        "w": 217,
+        "h": 42,
+        "top": 541
+      }
+    ],
+    "headerH": 65,
+    "sections": [
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 365
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 395
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 606
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 110
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 841
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 690
+      }
+    ],
+    "docH": 10072,
+    "slug": "momentic",
+    "url": "https://momentic.ai"
+  },
+  {
+    "title": "Agentic Testing for the Next Generation of Software | mabl",
+    "h1": {
+      "text": "85%",
+      "font": "Panton",
+      "size": 92,
+      "weight": "400",
+      "lh": 83,
+      "ls": "-2.75016px",
+      "color": "rgb(22, 22, 22)",
+      "w": 333,
+      "h": 83,
+      "top": 8811
+    },
+    "h2": {
+      "text": "Trusted when the stakes are highest",
+      "font": "Panton",
+      "size": 40,
+      "weight": "400",
+      "lh": 48,
+      "ls": "normal",
+      "color": "rgb(23, 23, 23)",
+      "w": 1440,
+      "h": 48,
+      "top": 1013
+    },
+    "heroP": {
+      "text": "No description available.",
+      "font": "\"Open Sans\"",
+      "size": 16,
+      "weight": "400",
+      "lh": 24,
+      "ls": "normal",
+      "color": "rgb(33, 33, 33)",
+      "w": 0,
+      "h": 0,
+      "top": 0
+    },
+    "ctas": [
+      {
+        "text": "Accept All",
+        "font": "\"Open Sans\"",
+        "size": 14,
+        "weight": "500",
+        "lh": 24,
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "w": 124,
+        "h": 44,
+        "top": 813
+      },
+      {
+        "text": "Book a Demo",
+        "font": "\"Open Sans\"",
+        "size": 14,
+        "weight": "600",
+        "lh": 21,
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "w": 127,
+        "h": 48,
+        "top": 337
+      }
+    ],
+    "headerH": 68,
+    "sections": [
+      {
+        "pt": 45,
+        "pb": 45,
+        "mt": 0,
+        "h": 879
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 90
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 4590
+      },
+      {
+        "pt": 75,
+        "pb": 0,
+        "mt": 0,
+        "h": 749
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 827
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 999
+      }
+    ],
+    "docH": 10930,
+    "slug": "mabl",
+    "url": "https://www.mabl.com"
+  },
+  {
+    "title": "AI Testing Agent & Automation Platform | TestSprite",
+    "h1": {
+      "text": "#1",
+      "font": "Newsreader",
+      "size": 74,
+      "weight": "400",
+      "lh": 71,
+      "ls": "-2.6021px",
+      "color": "rgb(21, 25, 22)",
+      "w": 86,
+      "h": 71,
+      "top": 12900
+    },
+    "h2": {
+      "text": "Introducing TestSprite 4.0\nand our new testing agent.",
+      "font": "Newsreader",
+      "size": 56,
+      "weight": "400",
+      "lh": 58,
+      "ls": "-0.84px",
+      "color": "rgb(245, 245, 244)",
+      "w": 624,
+      "h": 116,
+      "top": 2052
+    },
+    "heroP": {
+      "text": "Your team and your coding agents write the code. Our testing agent verifies it independent",
+      "font": "\"Geist Variable\"",
+      "size": 20,
+      "weight": "400",
+      "lh": 27,
+      "ls": "-0.16px",
+      "color": "rgb(21, 25, 22)",
+      "w": 520,
+      "h": 108,
+      "top": 189
+    },
+    "ctas": [
+      {
+        "text": "Get started free",
+        "font": "\"Geist Variable\"",
+        "size": 16,
+        "weight": "500",
+        "lh": 20,
+        "ls": "-0.096px",
+        "color": "rgb(251, 251, 249)",
+        "w": 165,
+        "h": 48,
+        "top": 329
+      },
+      {
+        "text": ">_\nWorking in a terminal?",
+        "font": "\"Geist Variable\"",
+        "size": 16,
+        "weight": "500",
+        "lh": 20,
+        "ls": "-0.096px",
+        "color": "rgb(21, 25, 22)",
+        "w": 238,
+        "h": 48,
+        "top": 329
+      }
+    ],
+    "headerH": 73,
+    "sections": [
+      {
+        "pt": 80,
+        "pb": 0,
+        "mt": 0,
+        "h": 1184
+      },
+      {
+        "pt": 112,
+        "pb": 112,
+        "mt": 0,
+        "h": 566
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 1219
+      },
+      {
+        "pt": 160,
+        "pb": 160,
+        "mt": 0,
+        "h": 1219
+      },
+      {
+        "pt": 160,
+        "pb": 160,
+        "mt": 0,
+        "h": 3344
+      },
+      {
+        "pt": 160,
+        "pb": 160,
+        "mt": 0,
+        "h": 1833
+      }
+    ],
+    "docH": 16563,
+    "slug": "testsprite",
+    "url": "https://www.testsprite.com"
+  },
+  {
+    "title": "Checksum: Ship faster without trading off quality",
+    "h1": {
+      "text": "",
+      "font": "\"Google Sans\"",
+      "size": 64,
+      "weight": "700",
+      "lh": 64,
+      "ls": "-1.28px",
+      "color": "rgba(255, 255, 255, 0.95)",
+      "w": 77,
+      "h": 64,
+      "top": 3609
+    },
+    "h2": {
+      "text": "Your coding agent needs a testing buddy",
+      "font": "\"Google Sans\"",
+      "size": 60,
+      "weight": "500",
+      "lh": 60,
+      "ls": "-1.2px",
+      "color": "rgba(255, 255, 255, 0.95)",
+      "w": 635,
+      "h": 120,
+      "top": 194
+    },
+    "heroP": {
+      "text": "By Role",
+      "font": "\"Google Sans\"",
+      "size": 16,
+      "weight": "700",
+      "lh": 26,
+      "ls": "normal",
+      "color": "rgb(0, 209, 255)",
+      "w": 0,
+      "h": 0,
+      "top": 0
+    },
+    "ctas": [],
+    "headerH": 46,
+    "sections": [
+      {
+        "pt": 80,
+        "pb": 80,
+        "mt": 0,
+        "h": 942
+      },
+      {
+        "pt": 80,
+        "pb": 80,
+        "mt": 0,
+        "h": 468
+      },
+      {
+        "pt": 80,
+        "pb": 80,
+        "mt": 0,
+        "h": 1000
+      },
+      {
+        "pt": 80,
+        "pb": 80,
+        "mt": 0,
+        "h": 819
+      },
+      {
+        "pt": 80,
+        "pb": 80,
+        "mt": 0,
+        "h": 809
+      },
+      {
+        "pt": 80,
+        "pb": 80,
+        "mt": 0,
+        "h": 413
+      }
+    ],
+    "docH": 5697,
+    "slug": "checksum",
+    "url": "https://www.checksum.ai"
+  },
+  {
+    "title": "AI QA for E2E and PR Testing on Web, Mobile & API",
+    "h1": {
+      "text": "Validate with context that compounds with every release",
+      "font": "Geist",
+      "size": 56,
+      "weight": "200",
+      "lh": 63,
+      "ls": "-1.4px",
+      "color": "rgb(23, 23, 23)",
+      "w": 414,
+      "h": 251,
+      "top": 4760
+    },
+    "h2": {
+      "text": "The verification layer for QA declaring war on AI slop, devs building with AI, teams shipp",
+      "font": "Geist",
+      "size": 52,
+      "weight": "450",
+      "lh": 55,
+      "ls": "-1.82px",
+      "color": "rgb(20, 20, 20)",
+      "w": 1100,
+      "h": 109,
+      "top": 207
+    },
+    "heroP": {
+      "text": "Get E2E verification at the speed you build. QA.tech is an AI testing tool for web, mobile",
+      "font": "Geist",
+      "size": 18,
+      "weight": "350",
+      "lh": 32,
+      "ls": "normal",
+      "color": "rgb(85, 85, 79)",
+      "w": 960,
+      "h": 64,
+      "top": 340
+    },
+    "ctas": [
+      {
+        "text": "Book a demo",
+        "font": "Geist",
+        "size": 16,
+        "weight": "600",
+        "lh": 24,
+        "ls": "normal",
+        "color": "rgb(23, 23, 23)",
+        "w": 143,
+        "h": 50,
+        "top": 428
+      },
+      {
+        "text": "Get started for free",
+        "font": "Geist",
+        "size": 16,
+        "weight": "600",
+        "lh": 24,
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "w": 193,
+        "h": 50,
+        "top": 428
+      },
+      {
+        "text": "Explore and improve test coverage",
+        "font": "Geist",
+        "size": 14,
+        "weight": "500",
+        "lh": 20,
+        "ls": "normal",
+        "color": "rgb(23, 23, 23)",
+        "w": 274,
+        "h": 38,
+        "top": 550
+      }
+    ],
+    "headerH": 65,
+    "sections": [
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 0
+      },
+      {
+        "pt": 24,
+        "pb": 32,
+        "mt": 0,
+        "h": 272
+      },
+      {
+        "pt": 64,
+        "pb": 32,
+        "mt": 0,
+        "h": 1032
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 267
+      },
+      {
+        "pt": 64,
+        "pb": 64,
+        "mt": 0,
+        "h": 917
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 586
+      }
+    ],
+    "docH": 7312,
+    "slug": "qa-tech",
+    "url": "https://qa.tech"
+  },
+  {
+    "title": "AI-Powered UI Test Automation | Reflect by SmartBear",
+    "h1": {
+      "text": "AI Test Automation for Web and Mobile Apps",
+      "font": "\"DM Sans\"",
+      "size": 64,
+      "weight": "700",
+      "lh": 72,
+      "ls": "normal",
+      "color": "rgb(255, 255, 255)",
+      "w": 936,
+      "h": 144,
+      "top": 267
+    },
+    "h2": {
+      "text": "So long, selectors",
+      "font": "\"DM Sans\"",
+      "size": 40,
+      "weight": "700",
+      "lh": 48,
+      "ls": "normal",
+      "color": "rgb(6, 28, 90)",
+      "w": 500,
+      "h": 48,
+      "top": 1710
+    },
+    "heroP": {
+      "text": "",
+      "font": "\"DM Sans\"",
+      "size": 20,
+      "weight": "700",
+      "lh": 30,
+      "ls": "normal",
+      "color": "rgb(33, 37, 41)",
+      "w": 678,
+      "h": 30,
+      "top": 347
+    },
+    "ctas": [
+      {
+        "text": "Try Reflect for free",
+        "font": "\"DM Sans\"",
+        "size": 16,
+        "weight": "600",
+        "lh": 24,
+        "ls": "normal",
+        "color": "rgb(255, 255, 255)",
+        "w": 192,
+        "h": 50,
+        "top": 495
+      }
+    ],
+    "headerH": 160,
+    "sections": [
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 1398
+      },
+      {
+        "pt": 120,
+        "pb": 120,
+        "mt": 0,
+        "h": 636
+      },
+      {
+        "pt": 0,
+        "pb": 120,
+        "mt": 128,
+        "h": 790
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 796
+      },
+      {
+        "pt": 120,
+        "pb": 120,
+        "mt": 0,
+        "h": 727
+      },
+      {
+        "pt": 0,
+        "pb": 120,
+        "mt": 0,
+        "h": 528
+      }
+    ],
+    "docH": 7077,
+    "slug": "reflect",
+    "url": "https://reflect.run"
+  },
+  {
+    "title": "Agentic Code Validation for Every Release",
+    "h1": {
+      "text": "Ship fast, with\nvalidation you trust",
+      "font": "\"Space Grotesk\"",
+      "size": 68,
+      "weight": "700",
+      "lh": 68,
+      "ls": "-2.025px",
+      "color": "rgb(240, 245, 243)",
+      "w": 1267,
+      "h": 135,
+      "top": 191
+    },
+    "h2": {
+      "text": "Wire validation\ninto your release",
+      "font": "\"Space Grotesk\"",
+      "size": 51,
+      "weight": "700",
+      "lh": 56,
+      "ls": "-1.02px",
+      "color": "rgb(240, 245, 243)",
+      "w": 422,
+      "h": 112,
+      "top": 1050
+    },
+    "heroP": null,
+    "ctas": [
+      {
+        "text": "Allow all",
+        "font": "sans-serif",
+        "size": 15,
+        "weight": "600",
+        "lh": 24,
+        "ls": "normal",
+        "color": "rgb(20, 20, 20)",
+        "w": 286,
+        "h": 58,
+        "top": 753
+      }
+    ],
+    "headerH": 48,
+    "sections": [
+      {
+        "pt": 90,
+        "pb": 90,
+        "mt": 0,
+        "h": 942
+      },
+      {
+        "pt": 0,
+        "pb": 90,
+        "mt": 0,
+        "h": 826
+      },
+      {
+        "pt": 0,
+        "pb": 90,
+        "mt": 0,
+        "h": 595
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 876
+      },
+      {
+        "pt": 90,
+        "pb": 0,
+        "mt": 0,
+        "h": 534
+      },
+      {
+        "pt": 90,
+        "pb": 90,
+        "mt": 0,
+        "h": 1136
+      }
+    ],
+    "docH": 5920,
+    "slug": "functionize",
+    "url": "https://www.functionize.com"
+  },
+  {
+    "title": "Applitools | AI-Augmented Testing",
+    "h1": {
+      "text": "AI writes code fast.\nKnow it works and looks right.",
+      "font": "\"Plus Jakarta Sans\"",
+      "size": 62,
+      "weight": "600",
+      "lh": 74,
+      "ls": "-1.86px",
+      "color": "rgb(39, 42, 43)",
+      "w": 827,
+      "h": 149,
+      "top": 236
+    },
+    "h2": {
+      "text": "Don't let probabilistic AI validate your AI-generated code",
+      "font": "\"Plus Jakarta Sans\"",
+      "size": 32,
+      "weight": "600",
+      "lh": 40,
+      "ls": "-0.64px",
+      "color": "rgb(255, 255, 255)",
+      "w": 580,
+      "h": 80,
+      "top": 1156
+    },
+    "heroP": {
+      "text": "Your team ships more code than it can review and test. Applitools catches visual\nand funct",
+      "font": "\"Plus Jakarta Sans\"",
+      "size": 20,
+      "weight": "400",
+      "lh": 30,
+      "ls": "normal",
+      "color": "rgb(0, 0, 0)",
+      "w": 827,
+      "h": 90,
+      "top": 409
+    },
+    "ctas": [
+      {
+        "text": "Schedule a demo",
+        "font": "\"Plus Jakarta Sans\"",
+        "size": 16,
+        "weight": "700",
+        "lh": 26,
+        "ls": "0.8px",
+        "color": "rgb(255, 255, 255)",
+        "w": 240,
+        "h": 46,
+        "top": 535
+      },
+      {
+        "text": "Start your free trial",
+        "font": "\"Plus Jakarta Sans\"",
+        "size": 16,
+        "weight": "700",
+        "lh": 26,
+        "ls": "0.8px",
+        "color": "rgb(219, 0, 98)",
+        "w": 240,
+        "h": 46,
+        "top": 535
+      },
+      {
+        "text": "Cookies Settings",
+        "font": "\"Plus Jakarta Sans\"",
+        "size": 13,
+        "weight": "600",
+        "lh": 16,
+        "ls": "0.13008px",
+        "color": "rgb(26, 132, 123)",
+        "w": 125,
+        "h": 40,
+        "top": 838
+      }
+    ],
+    "headerH": 119,
+    "sections": [
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 671
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 185
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 677
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 871
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 883
+      },
+      {
+        "pt": 0,
+        "pb": 0,
+        "mt": 0,
+        "h": 614
+      }
+    ],
+    "docH": 6545,
+    "slug": "applitools",
+    "url": "https://applitools.com"
+  },
+  {
+    "title": "#1 Unified Agentic Test Automation Platform",
+    "h1": {
+      "text": "From requirements to coverage\nin\nminutes\nwith AI.",
+      "font": "Inter",
+      "size": 60,
+      "weight": "700",
+      "lh": 64,
+      "ls": "-1px",
+      "color": "rgb(255, 255, 255)",
+      "w": 1200,
+      "h": 128,
+      "top": 238
+    },
+    "h2": {
+      "text": "Test automation that keeps pace with AI-driven development",
+      "font": "Inter",
+      "size": 48,
+      "weight": "600",
+      "lh": 54,
+      "ls": "-1px",
+      "color": "rgb(255, 255, 255)",
+      "w": 550,
+      "h": 162,
+      "top": 918
+    },
+    "heroP": {
+      "text": "Testsigma’s AI agents create your automated tests, for web, mobile, API, and Salesforce. T",
+      "font": "Inter",
+      "size": 16,
+      "weight": "400",
+      "lh": 24,
+      "ls": "-0.5px",
+      "color": "rgb(156, 163, 175)",
+      "w": 780,
+      "h": 48,
+      "top": 398
+    },
+    "ctas": [],
+    "headerH": 80,
+    "sections": [
+      {
+        "pt": 180,
+        "pb": 90,
+        "mt": 0,
+        "h": 809
+      },
+      {
+        "pt": 60,
+        "pb": 60,
+        "mt": 0,
+        "h": 597
+      },
+      {
+        "pt": 90,
+        "pb": 90,
+        "mt": 0,
+        "h": 4130
+      },
+      {
+        "pt": 84,
+        "pb": 92,
+        "mt": 0,
+        "h": 1183
+      },
+      {
+        "pt": 90,
+        "pb": 90,
+        "mt": 0,
+        "h": 982
+      },
+      {
+        "pt": 90,
+        "pb": 90,
+        "mt": 0,
+        "h": 1259
+      }
+    ],
+    "docH": 14452,
+    "slug": "testsigma",
+    "url": "https://testsigma.com"
+  }
+]

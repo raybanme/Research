@@ -1,0 +1,604 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qascade — three directions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+  img,svg{display:block}
+  a{color:inherit}
+  .wrap{max-width:1400px;margin:0 auto;padding:0 48px}
+
+  /* ---------- picker ---------- */
+  .picker{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);z-index:99;
+    display:flex;align-items:center;gap:4px;padding:6px;
+    background:rgba(10,10,10,.88);border:1px solid rgba(255,255,255,.16);border-radius:999px;
+    box-shadow:0 12px 40px rgba(0,0,0,.4);backdrop-filter:blur(12px)}
+  .picker span{font:500 10px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;
+    color:rgba(255,255,255,.45);padding:0 10px 0 12px}
+  .picker a{font:600 12px/1 Inter,sans-serif;letter-spacing:.02em;color:#fff;text-decoration:none;
+    padding:10px 15px;border-radius:999px;transition:background .16s}
+  .picker a:hover{background:rgba(255,255,255,.14)}
+
+  .strip{display:flex;justify-content:space-between;align-items:center;gap:24px;
+    padding:11px 48px;font:500 10px/1.4 'JetBrains Mono',monospace;
+    letter-spacing:.13em;text-transform:uppercase}
+  .strip b{font-weight:500}
+
+  /* =========================================================
+     A — QA WOLF · one colour, total confidence
+     ========================================================= */
+  .mock-a{background:#3B3BEF;color:#fff;
+    font-family:'Inter Tight',Inter,system-ui,sans-serif}
+  .mock-a .strip{border-bottom:1px solid rgba(255,255,255,.18);color:rgba(255,255,255,.72)}
+  .mock-a .strip b{color:#fff}
+
+  .a-nav{height:72px;display:flex;align-items:center;justify-content:space-between;
+    border-bottom:1px solid rgba(255,255,255,.2)}
+  .a-brand{display:flex;align-items:center;gap:9px;font-size:21px;font-weight:600;letter-spacing:-.03em}
+  .a-brand i{width:9px;height:9px;background:#fff;display:block;border-radius:2px}
+  .a-links{display:flex;gap:30px;font-size:14px;font-weight:500;color:rgba(255,255,255,.82)}
+  .a-links a{text-decoration:none}
+  .a-links a:hover{color:#fff}
+  .a-nav-right{display:flex;align-items:center;gap:22px;font-size:14px;font-weight:500}
+
+  .a-btn{display:inline-flex;align-items:center;gap:9px;height:48px;padding:0 24px;border-radius:8px;
+    font-size:16px;font-weight:500;text-decoration:none;transition:transform .16s,background .16s}
+  .a-btn-primary{background:#fff;color:#3B3BEF}
+  .a-btn-primary:hover{transform:translateY(-1px)}
+  .a-btn-ghost{border:1px solid rgba(255,255,255,.38);color:#fff}
+  .a-btn-ghost:hover{background:rgba(255,255,255,.1)}
+  .a-btn-sm{height:40px;padding:0 18px;font-size:14px;background:#fff;color:#3B3BEF;border-radius:8px}
+
+  .a-hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;
+    align-items:center;padding:64px 0 0}
+  .a-eyebrow{display:flex;align-items:center;gap:10px;font:500 11px/1 'JetBrains Mono',monospace;
+    letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-bottom:22px}
+  .a-eyebrow i{width:22px;height:1px;background:rgba(255,255,255,.8)}
+  .a-h1{margin:0;font-size:80px;line-height:.98;font-weight:500;letter-spacing:-2.8px;max-width:11ch}
+  .a-sub{margin:26px 0 0;font-size:20px;line-height:1.6;max-width:33ch;color:rgba(255,255,255,.9)}
+  .a-ctas{display:flex;gap:12px;margin-top:38px}
+  .a-note{margin-top:16px;font-size:12.5px;color:rgba(255,255,255,.62)}
+  .a-art{position:relative;height:400px;display:grid;place-items:center}
+  .a-art svg{width:100%;max-width:420px;height:auto}
+
+  .a-ticker{margin-top:44px;border-top:1px solid rgba(255,255,255,.22);
+    border-bottom:1px solid rgba(255,255,255,.22);padding:18px 0;
+    display:flex;flex-wrap:wrap;gap:38px;font-size:13px;color:rgba(255,255,255,.84)}
+  .a-ticker b{font-weight:600;color:#fff}
+  .a-ticker span{display:inline-flex;align-items:center;gap:8px}
+  .a-ticker u{width:5px;height:5px;border-radius:50%;background:#fff;display:block}
+
+  .a-logos{padding:26px 0 4px;display:flex;align-items:center;justify-content:space-between;
+    gap:24px;flex-wrap:wrap;font-size:19px;font-weight:600;letter-spacing:-.02em;
+    color:rgba(255,255,255,.62)}
+
+  .a-light{background:#fff;color:#151B26;padding:104px 0 96px}
+  .a-light .a-kicker{font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;
+    color:#3B3BEF;margin-bottom:18px}
+  .a-h2{margin:0;font-size:42px;line-height:1.12;font-weight:500;letter-spacing:-1.3px;max-width:19ch}
+  .a-h2 em{font-style:normal;color:#8A8FA8}
+  .a-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;margin-top:56px;
+    border-top:1px solid #E7E8F2;padding-top:32px}
+  .a-stat b{display:block;font-size:46px;font-weight:500;letter-spacing:-1.6px;line-height:1}
+  .a-stat span{display:block;margin-top:10px;font-size:13px;color:#5C6180;max-width:26ch;line-height:1.5}
+  .a-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:72px}
+  .a-step{border-top:2px solid #3B3BEF;padding-top:16px}
+  .a-step i{font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.1em;color:#3B3BEF;font-style:normal}
+  .a-step h4{margin:12px 0 6px;font-size:16px;font-weight:600;letter-spacing:-.01em}
+  .a-step p{margin:0;font-size:13.5px;line-height:1.55;color:#5C6180}
+
+  .a-foot{background:#2A2AD9;padding:56px 0 40px;margin-top:0}
+  .a-foot .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+  .a-foot h5{margin:0 0 14px;font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.14em;
+    text-transform:uppercase;color:rgba(255,255,255,.55)}
+  .a-foot a{display:block;text-decoration:none;font-size:13.5px;color:rgba(255,255,255,.82);
+    padding:5px 0}
+  .a-foot a:hover{color:#fff}
+  .a-foot p{margin:14px 0 0;font-size:13px;line-height:1.6;color:rgba(255,255,255,.6);max-width:30ch}
+  .a-foot-bottom{border-top:1px solid rgba(255,255,255,.2);margin-top:44px;padding-top:20px;
+    display:flex;justify-content:space-between;font-size:12px;color:rgba(255,255,255,.55)}
+
+  /* =========================================================
+     B — TESTSPRITE · editorial proof
+     ========================================================= */
+  .mock-b{background:#FBFBF9;color:#151916;font-family:Inter,system-ui,sans-serif}
+  .mock-b .strip{border-bottom:1px solid #E3E1DA;color:#7A7F78}
+  .mock-b .strip b{color:#0C130E}
+
+  .b-nav{height:73px;display:flex;align-items:center;justify-content:space-between;
+    border-bottom:1px solid #E3E1DA}
+  .b-brand{font-family:Newsreader,Georgia,serif;font-size:24px;letter-spacing:-.02em}
+  .b-brand i{display:inline-block;width:7px;height:7px;background:#0C130E;border-radius:50%;
+    margin-left:3px;vertical-align:super}
+  .b-links{display:flex;gap:30px;font-size:14px;color:#3F463F}
+  .b-links a{text-decoration:none}
+  .b-links a:hover{color:#0C130E}
+  .b-nav-right{display:flex;align-items:center;gap:20px;font-size:14px}
+
+  .b-btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 22px;border-radius:4px;
+    font-size:15px;font-weight:500;text-decoration:none;transition:background .16s,color .16s}
+  .b-btn-solid{background:#0C130E;color:#FBFBF9}
+  .b-btn-solid:hover{background:#1D2A22}
+  .b-btn-line{border:1px solid #CFCDC4;color:#151916}
+  .b-btn-line:hover{border-color:#8F958D}
+
+  .b-hero{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;padding:82px 0 64px;align-items:start}
+  .b-kicker{font:500 11px/1 'JetBrains Mono',monospace;letter-spacing:.16em;text-transform:uppercase;
+    color:#7A7F78;margin-bottom:24px;display:flex;align-items:center;gap:10px}
+  .b-kicker i{width:20px;height:1px;background:#B9BDB6}
+  .b-h1{margin:0;font-family:Newsreader,Georgia,serif;font-weight:400;
+    font-size:clamp(48px,5.2vw,72px);line-height:1.04;letter-spacing:-1.08px;max-width:13ch}
+  .b-h1 em{font-style:italic;color:#3E5B49}
+  .b-hero-right{padding-top:8px}
+  .b-sub{margin:0 0 32px;font-size:20px;line-height:1.62;color:#3F463F;max-width:36ch}
+  .b-ctas{display:flex;gap:10px;margin-bottom:18px}
+  .b-note{font-size:12.5px;color:#8A8F88;display:flex;gap:14px;flex-wrap:wrap}
+  .b-note span{display:inline-flex;align-items:center;gap:6px}
+  .b-note span::before{content:"";width:4px;height:4px;border-radius:50%;background:#B9BDB6}
+
+  .b-console{background:#0C130E;border-radius:4px;overflow:hidden;color:#F5F5F4;
+    font-family:Inter,sans-serif;box-shadow:0 30px 70px -30px rgba(12,19,14,.5)}
+  .b-console-top{height:40px;display:flex;align-items:center;gap:14px;padding:0 18px;
+    border-bottom:1px solid rgba(255,255,255,.1);font:400 11px/1 'JetBrains Mono',monospace;
+    letter-spacing:.04em;color:rgba(245,245,244,.55)}
+  .b-console-top i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.18);display:block}
+  .b-console-top b{margin-left:auto;font-weight:500;color:#9FE6BF;display:flex;align-items:center;gap:6px}
+  .b-console-top b::before{content:"";width:5px;height:5px;border-radius:50%;background:#35D07F}
+  .b-console-body{display:grid;grid-template-columns:236px 1fr;min-height:372px}
+  .b-side{border-right:1px solid rgba(255,255,255,.08);padding:18px 0;
+    background:#0A100C;font:400 11.5px/1 'JetBrains Mono',monospace}
+  .b-side-h{padding:0 18px 12px;color:rgba(245,245,244,.35);letter-spacing:.12em;text-transform:uppercase;font-size:10px}
+  .b-item{display:flex;align-items:center;gap:9px;padding:9px 18px;color:rgba(245,245,244,.55);font-size:11.5px}
+  .b-item.on{background:rgba(255,255,255,.06);color:#F5F5F4;box-shadow:inset 2px 0 0 #9FE6BF}
+  .b-item u{width:5px;height:5px;border-radius:50%;background:rgba(255,255,255,.25);display:block;flex:none}
+  .b-item.on u{background:#9FE6BF}
+  .b-tabs{display:flex;gap:8px;padding:16px 22px 0}
+  .b-tab{font-size:11.5px;font-weight:500;color:rgba(245,245,244,.55);
+    border:1px solid rgba(255,255,255,.14);border-radius:999px;padding:7px 13px}
+  .b-tab.on{background:#F5F5F4;color:#0C130E;border-color:#F5F5F4}
+  .b-rows{padding:14px 22px 22px}
+  .b-row{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:16px;align-items:center;
+    padding:11px 0;border-bottom:1px solid rgba(255,255,255,.07);font-size:12.5px}
+  .b-row time{font:400 10.5px/1 'JetBrains Mono',monospace;color:rgba(245,245,244,.35)}
+  .b-row span{color:rgba(245,245,244,.88)}
+  .b-row small{display:block;color:rgba(245,245,244,.42);font-size:11px;margin-top:3px}
+  .b-chip{font:500 9.5px/1 'JetBrains Mono',monospace;letter-spacing:.1em;text-transform:uppercase;
+    padding:5px 8px;border-radius:3px;white-space:nowrap}
+  .b-pass{background:rgba(53,208,127,.14);color:#7FE0AA}
+  .b-fail{background:rgba(233,74,59,.16);color:#FF9C90}
+  .b-heal{background:rgba(214,167,72,.15);color:#EFC36B}
+
+  .b-proof{border-top:1px solid #E3E1DA;border-bottom:1px solid #E3E1DA;
+    display:grid;grid-template-columns:repeat(4,1fr);margin-top:56px}
+  .b-proof div{padding:26px 26px 28px;border-right:1px solid #E3E1DA}
+  .b-proof div:last-child{border-right:0}
+  .b-proof b{display:block;font-family:Newsreader,Georgia,serif;font-size:36px;font-weight:400;
+    letter-spacing:-.02em;line-height:1}
+  .b-proof span{display:block;margin-top:8px;font:500 10px/1.4 'JetBrains Mono',monospace;
+    letter-spacing:.1em;text-transform:uppercase;color:#8A8F88}
+
+  .b-chapter{display:grid;grid-template-columns:1fr 1fr;gap:64px;padding:104px 0;align-items:center}
+  .b-h2{margin:0 0 20px;font-family:Newsreader,Georgia,serif;font-weight:400;font-size:44px;
+    line-height:1.08;letter-spacing:-.9px;max-width:16ch}
+  .b-p{margin:0;font-size:17px;line-height:1.68;color:#3F463F;max-width:44ch}
+  .b-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:14px;max-width:44ch}
+  .b-list li{display:flex;gap:12px;font-size:15px;line-height:1.5;color:#3F463F}
+  .b-list li::before{content:"";width:6px;height:6px;border-radius:50%;background:#0C130E;
+    margin-top:8px;flex:none}
+  .b-diff{background:#F5F3EC;border:1px solid #E3E1DA;border-radius:4px;padding:22px 24px;
+    font:400 12.5px/1.9 'JetBrains Mono',monospace;color:#3F463F}
+  .b-diff .h{display:flex;justify-content:space-between;color:#8A8F88;font-size:10.5px;
+    letter-spacing:.1em;text-transform:uppercase;margin-bottom:14px}
+  .b-diff .add{color:#1F7A4D}
+  .b-diff .del{color:#C0432F}
+  .b-diff .ctx{color:#8A8F88}
+  .b-diff .cap{margin-top:16px;padding-top:14px;border-top:1px solid #E3E1DA;font-family:Inter;
+    font-size:12.5px;color:#5C635C}
+
+  .b-foot{background:#F5F3EC;border-top:1px solid #E3E1DA;padding:52px 0 32px}
+  .b-foot .wrap{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:32px}
+  .b-foot h5{margin:0 0 12px;font:500 10px/1 'JetBrains Mono',monospace;letter-spacing:.14em;
+    text-transform:uppercase;color:#8A8F88}
+  .b-foot a{display:block;font-size:13.5px;text-decoration:none;color:#3F463F;padding:5px 0}
+  .b-foot a:hover{color:#0C130E}
+  .b-foot p{margin:12px 0 0;font-size:13px;line-height:1.6;color:#6B716B;max-width:30ch}
+  .b-foot-bottom{margin-top:40px;padding-top:18px;border-top:1px solid #E3E1DA;
+    display:flex;justify-content:space-between;font-size:11.5px;color:#8A8F88}
+
+  /* =========================================================
+     C — FUNCTIONIZE · the laboratory
+     ========================================================= */
+  .mock-c{background:#000;color:#F0F5F3;font-family:Inter,system-ui,sans-serif;position:relative;overflow:hidden}
+  .mock-c .strip{border-bottom:1px solid rgba(255,255,255,.09);color:rgba(240,245,243,.42)}
+  .mock-c .strip b{color:#B6FF00}
+
+  .c-nav{height:48px;display:flex;align-items:center;justify-content:space-between}
+  .c-brand{display:flex;align-items:center;gap:8px;font-family:'Space Grotesk',sans-serif;
+    font-size:17px;font-weight:700;letter-spacing:-.01em}
+  .c-brand i{width:7px;height:7px;border-radius:50%;background:#B6FF00;display:block;
+    box-shadow:0 0 12px rgba(182,255,0,.8)}
+  .c-links{display:flex;gap:26px;font-size:13px;color:rgba(240,245,243,.6)}
+  .c-links a{text-decoration:none}
+  .c-links a:hover{color:#F0F5F3}
+  .c-nav-right{display:flex;align-items:center;gap:16px;font-size:13px}
+  .c-btn{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 16px;border-radius:6px;
+    font-size:13px;font-weight:500;text-decoration:none;
+    background:#B6FF00;color:#000;transition:box-shadow .2s}
+  .c-btn:hover{box-shadow:0 0 30px rgba(182,255,0,.45)}
+
+  .c-hero{position:relative;padding:76px 0 0;text-align:center;z-index:2}
+  .c-eyebrow{display:inline-flex;align-items:center;gap:10px;font:500 11px/1 'JetBrains Mono',monospace;
+    letter-spacing:.18em;text-transform:uppercase;color:#B6FF00;margin-bottom:26px}
+  .c-eyebrow i{width:18px;height:1px;background:rgba(182,255,0,.5)}
+  .c-h1{margin:0 auto;font-family:'Space Grotesk',sans-serif;font-size:clamp(44px,5.4vw,68px);
+    line-height:1.02;font-weight:700;letter-spacing:-2.03px;max-width:17ch}
+  .c-h1 em{font-style:normal;color:#B6FF00}
+  .c-sub{margin:24px auto 0;font-size:15.5px;line-height:1.65;color:rgba(240,245,243,.62);max-width:56ch}
+
+  .c-field{display:flex;align-items:center;gap:12px;max-width:850px;height:96px;margin:38px auto 0;
+    padding:0 12px 0 28px;background:#0A0A0A;border:1px solid rgba(182,255,0,.34);border-radius:12px;
+    box-shadow:0 0 90px -30px rgba(182,255,0,.55);text-align:left}
+  .c-field span{flex:1;font:400 14.5px/1 'JetBrains Mono',monospace;color:rgba(240,245,243,.38)}
+  .c-field span u{color:#B6FF00;text-decoration:none;animation:blink 1.1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  .c-go{width:70px;height:70px;border-radius:50%;background:#B6FF00;color:#000;display:grid;
+    place-items:center;font-size:24px;font-weight:700;flex:none}
+  .c-micro{margin:16px auto 0;font:400 11.5px/1 'JetBrains Mono',monospace;
+    letter-spacing:.06em;color:rgba(240,245,243,.35);display:flex;gap:18px;justify-content:center}
+
+  .c-stage{position:relative;height:420px;margin-top:8px;overflow:hidden}
+  .c-floor{position:absolute;left:-30%;right:-30%;bottom:-40px;height:330px;
+    transform:perspective(520px) rotateX(64deg);transform-origin:bottom center;
+    background-image:
+      repeating-linear-gradient(90deg,rgba(182,255,0,.16) 0 1px,transparent 1px 64px),
+      repeating-linear-gradient(0deg,rgba(182,255,0,.16) 0 1px,transparent 1px 64px);
+    -webkit-mask-image:radial-gradient(ellipse at 50% 20%,#000 10%,transparent 72%);
+    mask-image:radial-gradient(ellipse at 50% 20%,#000 10%,transparent 72%)}
+  .c-glow{position:absolute;left:50%;bottom:150px;width:760px;height:300px;transform:translateX(-50%);
+    background:radial-gradient(ellipse at center,rgba(182,255,0,.22),transparent 68%);filter:blur(14px)}
+  .c-word{position:absolute;left:0;right:0;bottom:34px;text-align:center;
+    font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(64px,11vw,148px);
+    letter-spacing:-.05em;line-height:1;
+    background:linear-gradient(180deg,#F0F5F3 8%,#8E9A92 58%,#2C322E 100%);
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+    transform:perspective(700px) rotateX(14deg);opacity:.94}
+
+  .c-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:24px 0 96px}
+  .c-card{background:#080808;border:1px solid rgba(255,255,255,.09);border-radius:10px;
+    padding:24px;transition:border-color .2s,transform .24s}
+  .c-card:hover{border-color:rgba(182,255,0,.4);transform:translateY(-2px)}
+  .c-card i{font:500 10px/1 'JetBrains Mono',monospace;letter-spacing:.14em;text-transform:uppercase;
+    color:#B6FF00;font-style:normal}
+  .c-card h4{margin:14px 0 8px;font-size:17px;font-weight:600;letter-spacing:-.01em}
+  .c-card p{margin:0;font-size:13.5px;line-height:1.6;color:rgba(240,245,243,.55)}
+
+  .c-foot{border-top:1px solid rgba(255,255,255,.08);padding:36px 0 28px;
+    display:flex;justify-content:space-between;align-items:center;
+    font:400 11.5px/1.6 'JetBrains Mono',monospace;color:rgba(240,245,243,.35)}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1080px){
+    .wrap,.strip{padding-left:28px;padding-right:28px}
+    .a-hero,.b-hero{grid-template-columns:1fr;gap:40px}
+    .a-art{height:280px}
+    .a-h1{font-size:56px;letter-spacing:-1.8px}
+    .a-steps,.c-cards,.b-chapter{grid-template-columns:1fr 1fr}
+    .a-foot .wrap,.b-foot .wrap{grid-template-columns:1fr 1fr}
+    .b-console-body{grid-template-columns:1fr}
+    .b-side{display:none}
+    .b-proof{grid-template-columns:1fr 1fr}
+    .b-proof div:nth-child(2){border-right:0}
+    .b-proof div:nth-child(-n+2){border-bottom:1px solid #E3E1DA}
+  }
+  @media (max-width:720px){
+    .wrap,.strip{padding-left:20px;padding-right:20px}
+    .a-links,.b-links,.c-links{display:none}
+    .a-h1{font-size:40px;letter-spacing:-1.2px}
+    .a-stats,.a-steps,.c-cards,.b-chapter,.a-foot .wrap,.b-foot .wrap{grid-template-columns:1fr}
+    .a-stats{gap:24px}
+    .a-ticker{gap:18px;font-size:12px}
+    .a-logos{font-size:15px;gap:16px}
+    .b-proof{grid-template-columns:1fr 1fr}
+    .c-field{height:auto;padding:16px;flex-direction:column;align-items:stretch;gap:14px}
+    .c-go{width:100%;height:52px;border-radius:8px}
+    .c-h1{font-size:34px;letter-spacing:-1px}
+    .c-word{font-size:54px}
+    .c-stage{height:300px}
+    .picker span{display:none}
+  }
+</style>
+</head>
+<body>
+
+<nav class="picker">
+  <span>Qascade</span>
+  <a href="#a">A · QA Wolf</a>
+  <a href="#b">B · TestSprite</a>
+  <a href="#c">C · Functionize</a>
+</nav>
+
+<!-- ============================= A ============================= -->
+<section id="a" class="mock-a">
+  <div class="strip">
+    <span><b>A</b> · Reference: QA Wolf</span>
+    <span>One colour, total confidence</span>
+  </div>
+
+  <div class="wrap">
+    <header class="a-nav">
+      <div class="a-brand"><i></i>Qascade</div>
+      <nav class="a-links">
+        <a href="#">Product</a><a href="#">How it works</a><a href="#">Customers</a><a href="#">Pricing</a><a href="#">Docs</a>
+      </nav>
+      <div class="a-nav-right">
+        <a href="#" style="text-decoration:none">Sign in</a>
+        <a href="#" class="a-btn a-btn-sm">Start now</a>
+      </div>
+    </header>
+
+    <div class="a-hero">
+      <div>
+        <div class="a-eyebrow"><i></i>Autonomous QA · web / mobile / API</div>
+        <h1 class="a-h1">The QA factory.</h1>
+        <p class="a-sub">Agents that explore your app, break it on purpose, and hand you the fix — plus the regression test that proves it.</p>
+        <div class="a-ctas">
+          <a href="#" class="a-btn a-btn-primary">Start now →</a>
+          <a href="#" class="a-btn a-btn-ghost">See a live run</a>
+        </div>
+        <p class="a-note">No credit card · Read-only access · First run in 9 minutes</p>
+      </div>
+      <div class="a-art">
+        <svg viewBox="0 0 420 420" role="img" aria-label="Pixel Q mark">
+          <defs>
+            <pattern id="px1" width="12" height="12" patternUnits="userSpaceOnUse">
+              <rect width="7" height="7" fill="#fff" opacity=".16"/>
+            </pattern>
+            <pattern id="px2" width="12" height="12" patternUnits="userSpaceOnUse">
+              <rect width="7" height="7" fill="#fff" opacity=".34"/>
+            </pattern>
+          </defs>
+          <circle cx="205" cy="200" r="128" fill="none" stroke="url(#px1)" stroke-width="86"/>
+          <circle cx="205" cy="200" r="128" fill="none" stroke="url(#px2)" stroke-width="26"/>
+          <rect x="268" y="268" width="86" height="86" fill="url(#px2)" transform="rotate(45 311 311)"/>
+          <rect x="292" y="292" width="52" height="52" fill="#fff" opacity=".5" transform="rotate(45 318 318)"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="a-ticker">
+      <span><u></u><b>1,204</b> releases verified this month</span>
+      <span><u></u><b>38</b> regressions caught before merge</span>
+      <span><u></u><b>4 min</b> median time to first bug</span>
+    </div>
+
+    <div class="a-logos">
+      <span>Ramp</span><span>Linear</span><span>Vercel</span><span>Retool</span><span>Deel</span><span>Notion</span>
+    </div>
+  </div>
+
+  <div class="a-light">
+    <div class="wrap">
+      <p class="a-kicker">Why teams switch</p>
+      <h2 class="a-h2">Your agent ships the feature. <em>Qascade ships the proof.</em></h2>
+      <div class="a-stats">
+        <div class="a-stat"><b>3.2×</b><span>More flows covered than a hand-written suite, in the first week.</span></div>
+        <div class="a-stat"><b>0</b><span>Flaky tests left to triage. Selectors heal themselves.</span></div>
+        <div class="a-stat"><b>11 min</b><span>From pull request to a verified run, median.</span></div>
+      </div>
+      <div class="a-steps">
+        <div class="a-step"><i>01</i><h4>Point it at staging</h4><p>Read-only credentials. No SDK, no test IDs, no migration.</p></div>
+        <div class="a-step"><i>02</i><h4>It explores</h4><p>Maps every screen and state, then tries the paths a human wouldn't.</p></div>
+        <div class="a-step"><i>03</i><h4>It reproduces</h4><p>Captures the steps, the network, and the console for each bug.</p></div>
+        <div class="a-step"><i>04</i><h4>It guards</h4><p>Writes the regression test and keeps it green as the UI changes.</p></div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="a-foot">
+    <div class="wrap">
+      <div>
+        <div class="a-brand" style="margin-bottom:12px"><i></i>Qascade</div>
+        <p>The QA engineer that never sleeps, and never argues with a passing build.</p>
+      </div>
+      <div><h5>Product</h5><a href="#">Exploration</a><a href="#">Regression</a><a href="#">Maintenance</a><a href="#">API checks</a></div>
+      <div><h5>Company</h5><a href="#">Customers</a><a href="#">Careers</a><a href="#">Security</a><a href="#">Status</a></div>
+      <div><h5>Resources</h5><a href="#">Docs</a><a href="#">Changelog</a><a href="#">Blog</a><a href="#">Contact</a></div>
+    </div>
+    <div class="wrap a-foot-bottom">
+      <span>© 2026 Qascade, Inc.</span>
+      <span>Privacy · Terms · SOC 2 Type II</span>
+    </div>
+  </footer>
+</section>
+
+<!-- ============================= B ============================= -->
+<section id="b" class="mock-b">
+  <div class="strip">
+    <span><b>B</b> · Reference: TestSprite</span>
+    <span>Editorial proof</span>
+  </div>
+
+  <div class="wrap">
+    <header class="b-nav">
+      <div class="b-brand">Qascade<i></i></div>
+      <nav class="b-links">
+        <a href="#">Product</a><a href="#">How it works</a><a href="#">Customers</a><a href="#">Pricing</a><a href="#">Docs</a>
+      </nav>
+      <div class="b-nav-right">
+        <a href="#" style="text-decoration:none">Sign in</a>
+        <a href="#" class="b-btn b-btn-solid" style="height:40px;padding:0 18px">Start free</a>
+      </div>
+    </header>
+
+    <div class="b-hero">
+      <div>
+        <div class="b-kicker"><i></i>Autonomous QA engineer</div>
+        <h1 class="b-h1">Every release, <em>verified</em> before your users find out.</h1>
+      </div>
+      <div class="b-hero-right">
+        <p class="b-sub">Qascade explores your app the way a stubborn engineer would: it clicks the wrong thing, checks the total, then writes the test that keeps it fixed.</p>
+        <div class="b-ctas">
+          <a href="#" class="b-btn b-btn-solid">Run it on your app →</a>
+          <a href="#" class="b-btn b-btn-line">Watch a run</a>
+        </div>
+        <div class="b-note"><span>Read-only access</span><span>SOC 2 Type II</span><span>First run in 9 min</span></div>
+      </div>
+    </div>
+
+    <div class="b-console">
+      <div class="b-console-top">
+        <i></i><i></i><i></i>
+        <span>run_2026-12-01 · staging.qascade.app</span>
+        <b>LIVE</b>
+      </div>
+      <div class="b-console-body">
+        <aside class="b-side">
+          <div class="b-side-h">Run</div>
+          <div class="b-item on"><u></u>Explore</div>
+          <div class="b-item"><u></u>Checkout flow</div>
+          <div class="b-item"><u></u>Permissions</div>
+          <div class="b-item"><u></u>Refund state</div>
+          <div class="b-item"><u></u>Inventory sync</div>
+          <div class="b-side-h" style="padding-top:20px">Artifacts</div>
+          <div class="b-item"><u></u>3 traces</div>
+          <div class="b-item"><u></u>2 new tests</div>
+          <div class="b-item"><u></u>1 patch</div>
+        </aside>
+        <div>
+          <div class="b-tabs">
+            <span class="b-tab on">Live run</span>
+            <span class="b-tab">Agent</span>
+            <span class="b-tab">CLI</span>
+          </div>
+          <div class="b-rows">
+            <div class="b-row"><time>00:04</time><span>Opened cart with 3 items<small>Stripe sandbox · USD</small></span><span class="b-chip b-pass">Pass</span></div>
+            <div class="b-row"><time>00:11</time><span>Applied coupon <b style="font-weight:600">SAVE10</b> twice<small>Expected: rejected · Got: 20% off</small></span><span class="b-chip b-fail">Fail</span></div>
+            <div class="b-row"><time>00:19</time><span>Reproduced via 3-step trace<small>network 200 · console clean</small></span><span class="b-chip b-pass">Pass</span></div>
+            <div class="b-row"><time>00:26</time><span>Generated regression <b style="font-weight:600">coupon_is_single_use</b><small>Playwright · 14 lines · review ready</small></span><span class="b-chip b-heal">New</span></div>
+            <div class="b-row" style="border-bottom:0"><time>00:31</time><span>Checked order total after discount<small>$128.40 expected · $128.40 rendered</small></span><span class="b-chip b-pass">Pass</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="b-proof">
+      <div><b>1,204</b><span>Releases verified</span></div>
+      <div><b>38</b><span>Regressions caught</span></div>
+      <div><b>0</b><span>Flaky tests</span></div>
+      <div><b>9 min</b><span>To first run</span></div>
+    </div>
+
+    <div class="b-chapter">
+      <div>
+        <h2 class="b-h2">It doesn't just click. It checks what the click was worth.</h2>
+        <p class="b-p">A form that submits is not a form that works. Qascade reads the business state behind the screen — the total, the permission, the inventory count — and fails the run when the number is wrong.</p>
+        <ul class="b-list">
+          <li>Discounts that stack when they shouldn't</li>
+          <li>Totals that drift by a cent after tax</li>
+          <li>Roles that see a button they can't use</li>
+        </ul>
+      </div>
+      <div class="b-diff">
+        <div class="h"><span>Generated test</span><span>Playwright</span></div>
+        <div class="ctx">// coupon_is_single_use.spec.ts</div>
+        <div class="ctx">test('coupon cannot be applied twice', async ({ page }) =&gt; {</div>
+        <div class="ctx">&nbsp;&nbsp;await page.goto('/cart');</div>
+        <div class="add">+ await applyCoupon(page, 'SAVE10');</div>
+        <div class="del">- await applyCoupon(page, 'SAVE10');</div>
+        <div class="add">+ await expect(page.getByRole('alert')).toContainText('already used');</div>
+        <div class="add">+ await expect(total(page)).toHaveText('$128.40');</div>
+        <div class="ctx">});</div>
+        <div class="cap">Generated at 00:26 · 5 assertions · passes against the patched build</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="b-foot">
+    <div class="wrap">
+      <div>
+        <div class="b-brand" style="margin-bottom:10px">Qascade<i></i></div>
+        <p>Proof, not promises. Built for teams that ship on Fridays.</p>
+      </div>
+      <div><h5>Product</h5><a href="#">Exploration</a><a href="#">Regression</a><a href="#">Maintenance</a><a href="#">Business state</a></div>
+      <div><h5>Company</h5><a href="#">Customers</a><a href="#">Careers</a><a href="#">Security</a><a href="#">Status</a></div>
+      <div><h5>Resources</h5><a href="#">Docs</a><a href="#">Changelog</a><a href="#">Blog</a><a href="#">Contact</a></div>
+    </div>
+    <div class="wrap b-foot-bottom">
+      <span>© 2026 Qascade, Inc.</span>
+      <span>Privacy · Terms · SOC 2 Type II</span>
+    </div>
+  </footer>
+</section>
+
+<!-- ============================= C ============================= -->
+<section id="c" class="mock-c">
+  <div class="strip">
+    <span><b>C</b> · Reference: Functionize</span>
+    <span>The laboratory</span>
+  </div>
+
+  <div class="wrap">
+    <header class="c-nav">
+      <div class="c-brand"><i></i>QASCADE</div>
+      <nav class="c-links">
+        <a href="#">Platform</a><a href="#">How it works</a><a href="#">Pricing</a><a href="#">Docs</a>
+      </nav>
+      <div class="c-nav-right">
+        <a href="#" style="text-decoration:none;color:rgba(240,245,243,.6)">Sign in</a>
+        <a href="#" class="c-btn">Start free</a>
+      </div>
+    </header>
+
+    <div class="c-hero">
+      <div class="c-eyebrow"><i></i>Autonomous QA engine</div>
+      <h1 class="c-h1">Describe the app. Qascade finds <em>what breaks.</em></h1>
+      <p class="c-sub">An agent that explores, reproduces, and writes the regression test. No recording, no selectors, no maintenance queue.</p>
+      <div class="c-field">
+        <span>Paste your staging URL — https://staging.yourapp.com<u>▌</u></span>
+        <div class="c-go">→</div>
+      </div>
+      <div class="c-micro"><span>Read-only access</span><span>SOC 2 Type II</span><span>No credit card</span></div>
+    </div>
+
+    <div class="c-stage">
+      <div class="c-glow"></div>
+      <div class="c-floor"></div>
+      <div class="c-word">QASCADE</div>
+    </div>
+
+    <div class="c-cards">
+      <div class="c-card">
+        <i>01 · Explore</i>
+        <h4>It maps the unmarked path</h4>
+        <p>Every screen, modal, and empty state — including the ones no test plan mentions.</p>
+      </div>
+      <div class="c-card">
+        <i>02 · Reproduce</i>
+        <h4>It proves the bug is real</h4>
+        <p>Steps, network, console, and a video. Passed to you as a ticket, not a hint.</p>
+      </div>
+      <div class="c-card">
+        <i>03 · Guard</i>
+        <h4>It writes the test that keeps it dead</h4>
+        <p>Generates the regression suite and heals it as the interface moves.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <footer class="c-foot">
+      <span>© 2026 Qascade, Inc. · All systems operational</span>
+      <span>Privacy · Terms · Security</span>
+    </footer>
+  </div>
+</section>
+
+</body>
+</html>
